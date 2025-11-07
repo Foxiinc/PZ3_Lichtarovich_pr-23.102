@@ -2,3 +2,5 @@
 Student Name: Lichtarovich Nikita
 Группа: pr-23.102
 Group: pr-23.102
+
+Дата создания: 08.11.2025
